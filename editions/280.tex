@@ -1,0 +1,347 @@
+
+% v2-acmsmall-sample.tex, dated March 6 2012
+% This is a sample file for ACM small trim journals
+%
+% Compilation using 'acmsmall.cls' - version 1.3 (March 2012), Aptara Inc.
+% (c) 2010 Association for Computing Machinery (ACM)
+%
+% Questions/Suggestions/Feedback should be addressed to => "acmtexsupport@aptaracorp.com".
+% Users can also go through the FAQs available on the journal's submission webpage.
+%
+% Steps to compile: latex, bibtex, latex latex
+%
+% For tracking purposes => this is v1.3 - March 2012
+\documentclass[prodmode,acmtecs]{acmsmall} % Aptara syntax
+\usepackage[spanish,polish]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{fancyvrb}
+\usepackage{graphicx,hyperref}
+\newcommand\cutout[1]{}
+
+
+\usepackage[table]{xcolor}
+\usepackage[utf8]{inputenc}
+\usepackage[parfill]{parskip}
+\usepackage{tabulary}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{hyperref}    
+\usepackage[capitalize]{cleveref}
+
+
+% Metadata Information
+% !!! TODO: SET THESE VALUES !!!
+\acmVolume{0}
+\acmNumber{0}
+\acmArticle{CFP}
+\acmYear{0}
+\acmMonth{0}
+
+\newcounter{colstart}
+\setcounter{page}{4}
+
+\RecustomVerbatimCommand{\VerbatimInput}{VerbatimInput}%
+{
+%fontsize=\footnotesize,
+fontfamily=\rmdefault
+}
+
+
+\newcommand{\UnderscoreCommands}{%\do\verbatiminput%
+\do\citeNP \do\citeA \do\citeANP \do\citeN \do\shortcite%
+\do\shortciteNP \do\shortciteA \do\shortciteANP \do\shortciteN%
+\do\citeyear \do\citeyearNP%
+}
+
+\usepackage[strings]{underscore}
+
+
+
+% Document starts
+\begin{document}
+
+
+\setcounter{colstart}{\thepage}
+
+\acmArticle{CFP}
+\title{{\huge\sc SIGLOG Monthly 280}
+
+ December 2026}\author{ELLI ANASTASIADI\affil{Aalborg University, SE}\vspace*{-2.6cm}\begin{flushright}\includegraphics[width=30mm]{elli_anastasiadi.png}\end{flushright}}\begin{abstract}December 2026 edition of SIGLOG Monthly, featuring deadlines, calls and community announcements.
+\end{abstract}
+
+
+\maketitlee
+
+\href{https://lics.siglog.org/newsletters/}{Past Issues}
+ - 
+\href{https://lics.siglog.org/newsletters/inst.html}{How to submit an announcement}
+\section{Table of Contents}\begin{itemize}\item DEADLINES (\cref{deadlines}) 
+ 
+\item SIGLOG MATTERS 
+ 
+\begin{itemize}\item LICS 2027 (\cref{LICS2027})
+\end{itemize} 
+\item CALLS 
+ 
+\begin{itemize}\item CAV 2027 (CALL FOR PAPERS) (\cref{CAV2027})
+\item SPIN 2027 (CALL FOR PAPERS) (\cref{SPIN2027})
+\item COORDINATION 2027 (CALL FOR PAPERS) (\cref{COORDINATION2027})
+\item DL 2027 (CALL FOR PAPERS, For a full list of topics please visit the website) (\cref{DL2027})
+\item SCML (CALL FOR PAPERS) (\cref{SCML})
+\item Salomaa Prize 2027 (CALL FOR NOMINATIONS) (\cref{SalomaaPrize2027})
+\item EATCS Fellows 2027 (CALL FOR NOMINATIONS) (\cref{EATCSFellows2027})
+\end{itemize} 
+\end{itemize}\section{Deadlines}\label{deadlines}\rowcolors{1}{white}{gray!25}\begin{tabulary}{\linewidth}{LL}FSCD and CADE 2027:  & Dec 04, 2026 (Workshop proposal deadline) \\
+ACM SIGAI Autonomous Agents Research Award:  & Dec 05, 2026 (Nominations deadline) \\
+LICS 2027:  & Jan 14, 2027 (Titles and short abstracts), Jan 21, 2027 (Full papers), Jan 11, 2027 (Submission of workshop proposals) \\
+CAV 2027:  & Jan 20, 2027 (Full papers due), May 18, 2027 (Early registration deadline) \\
+SPIN 2027:  & Jan 21, 2027 (Abstract  deadline), Jan 28, 2027 (Paper  deadline) \\
+COORDINATION 2027:  & Jan 28, 2027 (Abstract  due), Feb 04, 2027 (Paper) \\
+Salomaa Prize 2027:  & Jan 31, 2027 (The deadline for nomination is) \\
+EATCS Fellows 2027:  & Feb 01, 2027 (Deadline) \\
+DEON 2027:  & Mar 05, 2027 (Abstract), Mar 12, 2027 (Paper) \\
+DL 2027:  & Mar 26, 2027 (Abstract registration deadline), Apr 02, 2027 (Submission deadline) \\
+FSCD 2027:  & Apr 19, 2027 (Abstract), Apr 26, 2027 (Submission), Jun 28, 2027 (Notification) \\
+\end{tabulary}
+\section{LICS 2027: Forty-Second Annual Symposium on LOGIC IN COMPUTER SCIENCE (LICS)}\label{LICS2027}  Montreal, 21–24 June 2027\\ 
+  \href{https://lics.siglog.org/lics27/cfw.php}{https://lics.siglog.org/lics27/cfw.php}\\ 
+CALL FOR WORKSHOPS 
+
+\begin{itemize}\item  IMPORTANT DATES FOR WORKSHOPS 
+ 
+\rowcolors{1}{white}{gray!25}\begin{tabulary}{\linewidth}{LL}Submission of workshop proposals:  & Jan 11, 2027 \\
+Notification of the accepted workshops:  & Feb 01, 2027 \\
+Program of the workshops ready:  & May 17, 2027 \\
+LICS workshops:  & June 19-20, 2027 \\
+LICS conference:  & June 21-24, 2027 \\
+\end{tabulary}
+ 
+\item  We invite proposals for workshops on topics of interest to the LICS conference. Typically, LICS workshops feature a number of invited speakers and a number of contributed presentations. The conference will provide a room, internet connection and help with some local organization. The workshops selection committee consists of the LICS Workshops Chair (Valentin Blot), the LICS General Chair, the LICS PC Chairs and the LICS Conference Chair. 
+ 
+\item  LICS workshops that will express interest in producing formal proceedings will be invited to do so in the series Electronic Notes in Theoretical and Applied Informatics and Computer Science (ENTICS, entics.episciences.org), an overlay series hosted by episciences.org, with the papers being published on the CORR arXiv (or HAL or Zenodo, if preferred). The series is fully open access, and there are no charges for publishing with ENTICS. It is indexed by DBLP and subscribes to DOAJ’s standards for online publishing. Workshop organizers may also choose to publish proceedings in another venue (e.g. journal special issues), or to have no formal proceedings. 
+ 
+\item  Proposals must be limited to three pages, should be submitted to lics27-workshops at valentinblot.org and should include: 
+ 
+\begin{itemize}\item  Workshop's name and URL if already available or from previous years
+\item  A short scientific summary and justification of the proposed topic; this should include a discussion of the particular benefits of the topic to the LICS community
+\item  A list of workshop organizers with contact information
+\item  Potential invited speakers (how many you would expect and, if possible, tentative names)
+\item  Procedures for selecting presentations (if you plan a call for contributed talks or papers followed by a selection procedure, the submission date should be scheduled after the conference's notification date - Apr 15, 2027 - and the notification should take place before the early registration deadline)
+\item  Plans for dissemination, if any (e.g. proceedings, journal special issue, etc.)
+\item  Proposed format and agenda (e.g. paper presentations, tutorials, demo sessions)
+\item  The proposed duration (e.g. 1/2, 1, 2 day(s))
+\item  Expected number of participants, providing some data on previous years, if the workshop has already been organized in the past.
+\end{itemize} 
+\end{itemize}\section{CAV 2027: 39th International Conference on Computer Aided Verification}\label{CAV2027}  Amsterdam, The Netherlands\\ 
+CALL FOR PAPERS 
+
+\begin{itemize}\item  IMPORTANT DATES 
+ 
+  All deadlines are AoE (Anywhere on Earth) and in 2027 
+ 
+\rowcolors{1}{white}{gray!25}\begin{tabulary}{\linewidth}{LL}Full papers due:  & Jan 20, 2027 \\
+Early reject notification:  & Mar 04, 2027 \\
+Artifact registration (Tool papers):  & Mar 08, 2027 \\
+Author response period:  & Mon, 5 April – Thu, 8 April 2027 \\
+Author notification:  & Apr 23, 2027 \\
+Artifact registration (non-Tool papers):  & Apr 26, 2027 \\
+Camera-ready deadline:  & May 18, 2027 \\
+Early registration deadline:  & May 18, 2027 \\
+Main conference:  & 19–23 July 2027, Amsterdam \\
+\end{tabulary}
+ 
+  Note that the artefact registration for tool papers has changed w.r.t. CAV 2026. 
+ 
+\item  SUBMISSION SITE 
+ 
+  Submissions will be due via HotCRP (exact link TBD) 
+ 
+\item  SCOPE 
+ 
+  CAV 2027 is the 39th in a series dedicated to the advancement of the theory and practice of computer-aided formal analysis methods for hardware and software systems. The conference covers the spectrum from theoretical results to concrete applications, with an emphasis on practical verification tools and the algorithms and techniques that are needed for their implementation. The proceedings of the conference will be published in the Springer-Verlag Lecture Notes in Computer Science series. A selection of papers is expected to be invited to a special issue of Formal Methods in System Design and the Journal of the ACM. CAV welcomes submissions on theory, algorithms, practice and/or tools. 
+ 
+  Submissions on a wide range of topics are sought, particularly ones that identify new research directions. CAV 2027 is not limited to topics discussed in previous instances of the conference. Authors concerned about the appropriateness of a topic may communicate with the conference chairs prior to submission. 
+ 
+\item  PAPER SUBMISSION 
+ 
+  For full details on topics of interest, the two-stage submission process, artefact evaluation, camera-ready versions, and types of submissions please visit the online CFP.  
+ 
+\item  CONTACT 
+ 
+  For questions please contact the PC chairs by sending an e-mail to: Cav2027@lists.utwente.nl 
+ 
+\begin{itemize}\item  Marieke Huisman, University of Twente
+\item  Joost-Pieter Katoen, RWTH Aachen University \& University of Twente
+\end{itemize} 
+\end{itemize}\section{SPIN 2027: The 33rd International Symposium on Model Checking Software}\label{SPIN2027}  April 14–15, 2027, co-located with ETAPS 2027 in Copenhagen, Denmark\\ 
+  \href{https://spin-web.github.io/SPIN2027/cfp}{https://spin-web.github.io/SPIN2027/cfp}\\ 
+CALL FOR PAPERS 
+
+\begin{itemize}\item  The SPIN symposium aims at bringing together researchers and practitioners interested in automated tool-based techniques for the analysis of software as well as models of software, for the purpose of verification and validation. The symposium focuses on software analysis using any automated techniques, including model checking, automated theorem proving, and symbolic execution. Submissions are called on theoretical results, novel algorithms, tool development, and empirical evaluation. With the exception of survey and history papers, the papers should contain original work that has not been submitted or accepted for publication elsewhere. 
+ 
+\item  Important Dates 
+ 
+\rowcolors{1}{white}{gray!25}\begin{tabulary}{\linewidth}{LL}Abstract submission deadline:  & Jan 21, 2027 \\
+Paper submission deadline:  & Jan 28, 2027 \\
+Artifact submission deadline (optional):  & Feb 04, 2027 \\
+Notification of acceptance:  & Mar 05, 2027 \\
+\end{tabulary}
+ 
+\item  Papers are solicited in three categories: 
+ 
+\begin{itemize}\item  Full Research Papers (16 pages, excluding bibliography and appendices);
+\item  Full Tool Papers (16 pages, excluding bibliography and appendices; providing an accompanying artifact is strongly encouraged);
+\item  Short Papers (6 pages, excluding bibliography and appendices).
+\end{itemize} 
+  Papers should be submitted via the EasyChair SPIN 2027 submission website at \href{https://easychair.org/conferences/?conf=spin2027}{https://easychair.org/conferences/?conf=spin2027} 
+ 
+  Submissions should adhere to Springer's LNCS format. At least one author of each accepted paper must attend the symposium and present the paper. A Best Paper award will be announced and handed out at the conference. 
+ 
+\item  For more details, see the SPIN 2027 website at \href{https://spin-web.github.io/SPIN2027/cfp}{https://spin-web.github.io/SPIN2027/cfp}, or contact the SPIN 2027 PC chairs: 
+ 
+\begin{itemize}\item  Emily Yu <z.yu@liacs.leidenuniv.nl>
+\item  Carlos E. Budde <cesbu@dtu.dk>
+\end{itemize} 
+\end{itemize}\section{COORDINATION 2027: 29th International Conference on Coordination Models and Languages}\label{COORDINATION2027}  June 14-18, 2027, Augsburg, Germany\\ 
+  \href{https://www.discotec.org/2027/coordination}{https://www.discotec.org/2027/coordination}\\ 
+CALL FOR PAPERS 
+
+\begin{itemize}\item  COORDINATION is part of the DisCoTec conference series, one of the major events sponsored by the International Federation for Information Processing (IFIP) and the European Association for Programming Languages and Systems (EAPLS). 
+ 
+\item  COORDINATION welcomes submissions related to Foundations of Coordination, Languages, Protocols \& Programming Models, Distributed, Cloud \& Data Coordination, AI, Agentic, Autonomous \& Cyber-Physical Coordination, Engineering Trustworthy \& Adaptive Coordinated Systems, Tools, Applications, Experience \& Community Resources. 
+ 
+\item  Accepted contributions will be published by Springer as an LNCS-IFIP volume, an Artefact Evaluation Committee will evaluate artefact submissions, and a special issue is planned. 
+ 
+\item  Important dates: 
+ 
+\rowcolors{1}{white}{gray!25}\begin{tabulary}{\linewidth}{LL}Abstract submission due:  & Jan 28, 2027 \\
+Paper submission:  & Feb 04, 2027 \\
+Notification:  & Mar 22, 2027 \\
+\end{tabulary}
+ 
+\end{itemize}\section{DL 2027: Description Logics 2027}\label{DL2027}CALL FOR PAPERS 
+
+\begin{itemize}\item  IMPORTANT DATES (all times are 23:59 Anywhere On Earth, UTC-12) 
+ 
+\rowcolors{1}{white}{gray!25}\begin{tabulary}{\linewidth}{LL}Abstract registration deadline:  & Mar 26, 2027 \\
+Submission deadline:  & Apr 02, 2027 \\
+Notification:  & May 07, 2027 \\
+Camera-ready deadline:  & Jun 09, 2027 \\
+\end{tabulary}
+ 
+  We plan to hold DL 2027 as an in-person event. To encourage engaging discussions and valuable connections, at least one author of each accepted paper must attend the workshop in person. 
+ 
+\item  GENERAL INFORMATION 
+ 
+  The DL workshop is the major annual event of the description logic research community. It is the forum at which those interested in description logics, both from academia and industry, meet to discuss ideas, share information, and compare experiences. 
+ 
+  As 2027 marks the 40th edition of the event, we look forward to a strong turnout, with established researchers, students, and newcomers to the area coming together to reflect on the advances and successes of DL research and the challenges for the future. 
+ 
+\item  TOPICS  
+ 
+\end{itemize}For a full list of topics please visit the website 
+
+\begin{itemize}\item  SUBMISSIONS 
+ 
+  Traditionally, the DL review process follows a single-blind model, where reviewers can see the authors' names. Therefore, for standard submissions, please include author names in your submitted files. However, if you have a specific reason to remain anonymous, you may opt for the anonymous (i.e., double-blind) submission option instead. 
+ 
+\item  Submission Categories 
+ 
+  Submissions within the scope of the workshop are invited in one of the following formats: 
+ 
+\begin{itemize}\item  1. Regular Papers: Up to 11 pages (excluding references);
+\item  2. Extended Abstracts: 2 to 4 pages (excluding references).
+\end{itemize} 
+  All submissions must follow the CEURART formatting style using our DL-specific template available at \href{https://dl-2027.github.io/assets/CEURART-DL27.zip}{https://dl-2027.github.io/assets/CEURART-DL27.zip} 
+ 
+  Submissions should be made through EasyChair: \href{https://easychair.org/conferences/?conf=dl2027}{https://easychair.org/conferences/?conf=dl2027}. 
+ 
+\item  Regular Papers 
+ 
+\begin{itemize}\item  Must provide substantial contributions that can be cited in other publications;
+\item  Should not have been previously published or be under submission elsewhere;
+\item  May include an appendix with additional proofs, evaluation data, or other relevant content.
+\end{itemize} 
+\item  Extended Abstracts 
+ 
+\begin{itemize}\item  Should ideally include an appendix with additional proofs, evaluation data, or an extended version of the paper;
+\item  If the abstract is based on a paper accepted or under review at another venue, the authors must clearly state the venue and the paper’s status;
+\item  The appendix is optional and will be reviewed at the discretion of the reviewers, but it will not be included in the proceedings;
+\item  Unlike the main submission, the appendix does not need to follow the CEURART format.
+\end{itemize} 
+\item  Presentation Selection 
+ 
+  Accepted submissions (both regular papers and extended abstracts) will be considered for oral or poster presentations at the workshop. The selection will be based solely on content quality, not on the type of submission. 
+ 
+\item  Workshop Proceedings 
+ 
+  Accepted papers will be published as informal proceedings. The proceedings shall be submitted to the CEUR Workshop Proceedings series for online publication. The copyright of papers remains with the authors. 
+ 
+\item  Anonymous Submission 
+ 
+  In justified cases, if you wish your submission to be handled anonymously (i.e., double-blind), please send an e-mail to the PC co-chairs explaining the reasons. You will receive instructions on how to proceed. 
+ 
+\item  ORGANIZATION 
+ 
+  General Chair: 
+ 
+\begin{itemize}\item  Patrick Koopmann, Vrije Universiteit Amsterdam, The Netherlands
+\end{itemize} 
+  Program Chairs: 
+ 
+\begin{itemize}\item  Camille Bourgaux, CNRS \& ENS, France
+\item  Ivan Varzinczak, Université Sorbonne Paris Nord, France
+\end{itemize} 
+  Local Chairs: 
+ 
+\begin{itemize}\item  Jieying Chen, Vrije Universiteit Amsterdam, The Netherlands
+\item  Ronald de Haan, Universiteit van Amsterdam, The Netherlands
+\end{itemize} 
+\item  Contact 
+ 
+  PC co-chairs can be contacted via e-mail: dl2027@easychair.org 
+ 
+\end{itemize}\section{SCML: A PUBLICATION FORUM FOR SYMBOLIC COMPUTATION AND MACHINE LEARNING}\label{SCML}  An Initiative of the Research Institute for Symbolic Computation (RISC)\\ 
+  \href{https://scml.risc.jku.at}{https://scml.risc.jku.at}\\ 
+CALL FOR PAPERS 
+
+\begin{itemize}\item  The SCML publishing forum is dedicated to all research that strives to combine Symbolic Computation (SC) and Machine Learning (ML) as two major approaches to ``Artificial Intelligence'', in particular the application of ML to SC, the application of SC to ML, and the hybrid combination of SC and ML to solving problems. We consider submissions that explore the interaction between the two fields - not standalone works on either SC or ML. 
+ 
+\item  SCML papers can be continuously submitted and enter the reviewing process immediately after their submission. The final versions of accepted papers are published in the electronic ``RISC Proceedings on Symbolic Computation and Machine Learning'' and are freely available for download from the SCML web page under a Creative Commons License. They are archived in the ePUB repository of the Johannes Kepler University Linz with a DOI and also indexed in major aggregators. 
+ 
+\item  Authors of accepted papers are expected to present them at a subsequent SCML workshop. These workshops take place in semi-regular intervals in purely online form (via Zoom), typically in half a day. 
+ 
+\item  Authors of accepted SCML papers that present original research may be invited to submit extended versions of their papers to the SCML Track of the Journal of Symbolic Computation. 
+ 
+\item  Web Page \& Submission: \href{https://scml.risc.jku.at}{https://scml.risc.jku.at} 
+ 
+\end{itemize}\section{Salomaa Prize 2027}\label{SalomaaPrize2027}CALL FOR NOMINATIONS 
+
+\begin{itemize}\item  The Salomaa Prize in Automata Theory, Formal Languages, and Related Topics is awarded annually at the conference DLT (Developments in Language Theory). It consists of the diploma and the prize of 2000 Euros donated by the University of Turku. The award is given to a distinguished researcher for their fundamental achievements in automata theory and related topics. 
+ 
+  The achievement might be a single article, a series of articles, or broader impact on the theory. The main criterion is the scientific excellence of the work. 
+ 
+  The Salomaa Prize 2027 will be awarded at DLT 2027 in Saskatoon, Canada. 
+ 
+The deadline for nomination is: Jan 31, 2027 
+ 
+  Nominations, which consist of a description of the nominee's work and rationale for the award, signed by at least two recognized researchers, should be sent by electronic mail to the chair of the selection committee: 
+ 
+\begin{itemize}\item  Christian Choffrut, Université Paris Cité <cc@irif.fr>
+\end{itemize} 
+  For all further information, see the guidelines on the Salomaa Prize website: \href{https://math.utu.fi/salomaaprize/}{https://math.utu.fi/salomaaprize/} 
+ 
+\end{itemize}\section{EATCS Fellows 2027}\label{EATCSFellows2027}  \href{https://eatcs.org/index.php/component/content/article/1-news/3044-eatcs-fellows-2027-call-for-nominations}{https://eatcs.org/index.php/component/content/article/1-news/3044-eatcs-fellows-2027-call-for-nominations}\\ 
+CALL FOR NOMINATIONS 
+
+\begin{itemize}\item  DETAILS 
+ 
+  Nominations for 2027 EATCS Fellows are now open. The call is available at the link above and has all the details regarding the nomination process. The list of EATCS Fellows is at \href{https://eatcs.org/index.php/eatcs-fellows}{https://eatcs.org/index.php/eatcs-fellows} 
+ 
+\item  DATES 
+ 
+Deadline: Feb 01, 2027 
+ 
+\end{itemize}
+
+
+\bigskip Links: \href{http://siglog.org/}{SIGLOG website}, \href{https://lics.siglog.org}{LICS website}, \href{https://lics.siglog.org/newsletters/}{SIGLOG Monthly}\end{document}
